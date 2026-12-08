@@ -1,0 +1,6 @@
+{
+  "name": "MAB Environment & Ecology",
+  "description": "Independent ecological consultancy in Thirsk, North Yorkshire providing bat surveys, Biodiversity Net Gain, protected species assessments, and CIEEM-registered planning support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
