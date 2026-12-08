@@ -1,4 +1,5 @@
 import { COMPANY_INFO } from '../data/ecologyData';
+import { Logo } from './Logo';
 import type { PageRoute } from './Header';
 
 interface FooterProps {
@@ -20,9 +21,10 @@ export function Footer({ onNavigate, onRequestQuote }: FooterProps) {
                 e.preventDefault();
                 onNavigate('home');
               }}
-              className="font-display text-xl font-semibold tracking-tight text-[#141A16]"
+              aria-label="MAB Ecology — home"
+              className="inline-block rounded-sm transition-opacity hover:opacity-80"
             >
-              {COMPANY_INFO.name}
+              <Logo className="h-24" />
             </a>
             <p className="mt-2.5 text-sm text-[#4A564E] max-w-sm leading-relaxed">
               Independent ecological consultancy based in Thirsk, North Yorkshire. CIEEM Registered
