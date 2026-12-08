@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { COMPANY_INFO } from '../data/ecologyData';
+import { Logo } from './Logo';
 
 export type PageRoute = 'home' | 'services' | 'about' | 'insights';
 
@@ -32,7 +32,7 @@ export function Header({ currentPage, onNavigate, onRequestQuote }: HeaderProps)
 
   return (
     <header className="sticky top-0 z-40 bg-[#F8F9F8]/95 backdrop-blur-sm border-b border-[#DCE2DC]">
-      <div className="max-w-[1280px] mx-auto px-6 lg:px-10 h-16 flex items-center justify-between gap-8">
+      <div className="max-w-[1280px] mx-auto px-6 lg:px-10 h-20 md:h-24 flex items-center justify-between gap-8">
         {/* Zone 1: Single-element clean wordmark */}
         <a
           href="/"
@@ -40,9 +40,10 @@ export function Header({ currentPage, onNavigate, onRequestQuote }: HeaderProps)
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="font-display text-xl font-semibold tracking-tight text-[#141A16] whitespace-nowrap shrink-0 hover:text-[#1B4332] transition-colors"
+          aria-label="MAB Ecology — home"
+          className="shrink-0 rounded-sm transition-opacity hover:opacity-80"
         >
-          {COMPANY_INFO.shortName}
+          <Logo className="h-14 md:h-[72px]" />
         </a>
 
         {/* Zone 2: 5 concise single-line text navigation links */}
